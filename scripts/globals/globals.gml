@@ -1,0 +1,1 @@
+global.gridSpace = 32
